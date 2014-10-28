@@ -1,0 +1,2 @@
+
+If you feel your messages are not safe –  creating [secure web based emails](https://mysecurezone.com/why-mysecurezone#100k-USD-guarantee) might be the perfect solution to improve your web privacy and forget hacker attacks.
